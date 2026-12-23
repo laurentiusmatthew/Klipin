@@ -1,0 +1,120 @@
+/* ==========================================================================
+   HeatmapTimeline.module.css
+   Scoped styles for Virality Heatmap & Video Timeline (Matte Charcoal Edition)
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.76rem;
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.naBadge {
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  background: var(--bg-surface-elevated);
+  padding: 0.14rem 0.52rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+}
+
+.canvasCard {
+  position: relative;
+  background: #1a1a1d;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 4px;
+  overflow: hidden;
+}
+
+.svg {
+  cursor: pointer;
+  display: block;
+}
+
+.tooltip {
+  position: absolute;
+  top: 6px;
+  background: var(--bg-surface-elevated);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  padding: 3px 8px;
+  font-size: 0.66rem;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+  z-index: 10;
+}
+
+.tooltipTime {
+  font-weight: 700;
+}
+
+.tooltipInterest {
+  color: #ff855e;
+  font-size: 0.62rem;
+}
+
+.footerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.legendGroup {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-sans);
+}
+
+.dotPrimary {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--primary);
+  box-shadow: 0 0 6px var(--primary-glow);
+}
+
+.boxClip {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  border: 1px dashed rgba(255, 77, 26, 0.65);
+  background: rgba(255, 77, 26, 0.16);
+}

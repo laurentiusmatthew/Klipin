@@ -1,0 +1,478 @@
+/* ==========================================================================
+   CHEAT CLIP PRO — Shared Semantic Component Classes
+   Matte Charcoal & Fiery Orange-Red Edition
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   APP HEADER — Logo, Prompt Marker, Pro Badge, Status Dot
+   -------------------------------------------------------------------------- */
+
+.prompt-marker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff4d1a 0%, #ff6a2b 100%);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.12rem;
+  line-height: 1;
+  user-select: none;
+  box-shadow: 0 4px 14px rgba(255, 77, 26, 0.32);
+  margin-right: 0.15rem;
+}
+
+.logo-title {
+  font-family: var(--font-heading) !important;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-title-separator {
+  color: var(--text-muted);
+  font-weight: 500;
+  margin: 0 0.35rem;
+}
+
+.pro-badge {
+  background: rgba(255, 77, 26, 0.14);
+  border: 1px solid rgba(255, 77, 26, 0.38);
+  color: #ff7e57;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  padding: 0.16rem 0.55rem;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--primary);
+  box-shadow: 0 0 8px rgba(255, 77, 26, 0.55);
+  flex-shrink: 0;
+}
+
+.header-subtitle {
+  font-family: var(--font-sans) !important;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+.logo-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------------
+   HEADER NAV BUTTONS — Base, Cookie active/inactive, Clear, Update, Support
+   -------------------------------------------------------------------------- */
+
+.header-nav-btn {
+  padding: 0.48rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.header-nav-btn:hover {
+  background: var(--bg-surface-hover);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: var(--text-primary);
+}
+
+.header-nav-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Cookies button — active (has cookies set) */
+.header-nav-btn.cookies-active {
+  background: rgba(52, 211, 153, 0.1);
+  border: 1px solid rgba(52, 211, 153, 0.32);
+  color: #6ee7b7;
+}
+
+.header-nav-btn.cookies-active:hover {
+  background: rgba(52, 211, 153, 0.16);
+  border-color: rgba(52, 211, 153, 0.5);
+  color: #a7f3d0;
+}
+
+/* Support / donate button */
+.header-nav-btn.support-btn {
+  background: rgba(255, 77, 26, 0.14);
+  border: 1px solid rgba(255, 77, 26, 0.38);
+  color: #ff855e;
+  text-decoration: none;
+}
+
+.header-nav-btn.support-btn:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(255, 77, 26, 0.28);
+}
+
+/* Cookie status indicator */
+.cookie-status-icon {
+  font-size: 0.85rem;
+  color: #34d399;
+}
+
+.cookie-status-icon.inactive {
+  opacity: 0.5;
+  color: inherit;
+}
+
+/* --------------------------------------------------------------------------
+   WORKFLOW TAB COUNTER BADGES
+   -------------------------------------------------------------------------- */
+
+.workflow-tab-count {
+  background: rgba(255, 77, 26, 0.15);
+  color: #ff855e;
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.12rem 0.48rem;
+  border-radius: var(--radius-full);
+}
+
+/* --------------------------------------------------------------------------
+   VIRALITY SCORE MINI-BADGE (inside sidebar clip picker)
+   Clean Modern Matte System (No Neon Clutter)
+   -------------------------------------------------------------------------- */
+
+.virality-mini-badge {
+  font-size: 0.69rem;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  font-variant-numeric: tabular-nums;
+  padding: 0.12rem 0.48rem;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.virality-mini-badge.score-high {
+  color: #ff855e;
+  background: rgba(255, 77, 26, 0.15);
+  border: 1px solid rgba(255, 77, 26, 0.36);
+  box-shadow: none;
+}
+
+.virality-mini-badge.score-mid {
+  color: #e4e4e7;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: none;
+}
+
+.virality-mini-badge.score-low {
+  color: #a1a1aa;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: none;
+}
+
+/* Timestamp under mini-badge */
+.virality-mini-ts {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.68rem;
+  white-space: nowrap;
+  cursor: pointer;
+  padding: 2px 5px;
+  border-radius: 5px;
+  transition: all 0.15s ease;
+}
+
+.virality-mini-ts:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Sidebar clip item layout */
+.sidebar-clip-item-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   CLIP DOWNLOAD BUTTON — Harmonized Orange-Red & Charcoal States
+   -------------------------------------------------------------------------- */
+
+.clip-dl-btn {
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  font-family: var(--font-heading);
+  font-size: 0.79rem;
+  font-weight: 700;
+  border-radius: 10px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.clip-dl-btn:hover {
+  cursor: pointer;
+}
+
+.clip-dl-btn.state-idle {
+  background: rgba(255, 77, 26, 0.13);
+  border: 1px solid rgba(255, 77, 26, 0.36);
+  color: #ff855e;
+  cursor: pointer;
+}
+
+.clip-dl-btn.state-idle:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(255, 77, 26, 0.26);
+  transform: translateY(-1px);
+}
+
+.clip-dl-btn.state-ready {
+  background: var(--primary);
+  border: 1px solid var(--primary-hover);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.clip-dl-btn.state-downloading {
+  background: var(--bg-surface-elevated);
+  border: 1px solid rgba(255, 77, 26, 0.38);
+  color: #ff855e;
+  cursor: wait;
+}
+
+.clip-dl-btn.state-ready:hover {
+  background: var(--primary-hover);
+  box-shadow: 0 6px 18px rgba(255, 94, 30, 0.32);
+}
+
+/* --------------------------------------------------------------------------
+   INLINE CLIP REAL-TIME DOWNLOAD PROGRESS CARD
+   -------------------------------------------------------------------------- */
+
+.clip-download-progress-card {
+  margin-top: 0.6rem;
+  padding: 0.65rem 0.85rem;
+  background: var(--bg-surface-elevated);
+  border: 1px solid rgba(255, 77, 26, 0.3);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  animation: fadeIn 0.2s ease;
+}
+
+.clip-download-progress-card .progress-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.clip-download-progress-card .progress-card-title {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  color: #ff855e;
+  font-weight: 700;
+}
+
+.clip-download-progress-card .progress-track {
+  width: 100%;
+  height: 5px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.clip-download-progress-card .progress-fill-bar {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: linear-gradient(90deg, #ff4d1a 0%, #ff7a45 100%);
+  transition: width 0.3s ease;
+}
+
+.clip-download-progress-card .progress-card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.71rem;
+  color: var(--text-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   SCORE META ROW — clip card score + timestamp row
+   -------------------------------------------------------------------------- */
+
+.score-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------------
+   COPY TITLE MINI BUTTON — inside clip card header
+   -------------------------------------------------------------------------- */
+
+.copy-title-btn {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+  color: var(--text-secondary);
+  padding: 0.22rem 0.58rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  flex-shrink: 0;
+}
+
+.copy-title-btn:hover {
+  background: var(--bg-surface-hover);
+  color: var(--text-primary);
+  border-color: rgba(255, 77, 26, 0.4);
+}
+
+/* --------------------------------------------------------------------------
+   WORKFLOW TAB PREVIEW LABELS (studio section)
+   -------------------------------------------------------------------------- */
+
+.studio-tab-preview-title {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.studio-tab-preview-name {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.studio-tab-preview-count {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+/* --------------------------------------------------------------------------
+   GENERIC LAYOUT UTILITY CLASSES
+   -------------------------------------------------------------------------- */
+
+.flex-row {
+  display: flex;
+  align-items: center;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* --------------------------------------------------------------------------
+   FORM ROW LABEL & DIVIDER
+   -------------------------------------------------------------------------- */
+
+.form-row-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.35rem;
+}
+
+.row-divider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 0.2rem 0;
+}
+
+/* --------------------------------------------------------------------------
+   SUMMARY PANEL VALUES (inside result summary sidebar)
+   -------------------------------------------------------------------------- */
+
+.summary-value-primary {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.summary-value-accent {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.summary-value-green {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #ff855e;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.summary-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+}
+
+.summary-row-header {
+  padding: 0.2rem 0.6rem 0.15rem;
+  font-size: 0.69rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}

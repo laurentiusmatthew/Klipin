@@ -1,0 +1,235 @@
+/* ==========================================================================
+   Tab 03 - Batch Progress Modal
+   ========================================================================== */
+/* ============================================================
+   Batch Progress Modal Styles
+   ============================================================ */
+.batch-progress-card {
+  background: linear-gradient(180deg, #222222 0%, #161616 100%);
+  border: 1px solid rgba(255, 77, 26, 0.28);
+  border-radius: 9999px;
+  width: 100%;
+  max-width: 680px;
+  padding: 1.75rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(255, 77, 26, 0.2);
+  animation: modalSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.batch-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.batch-progress-header h3 {
+  font-size: 1.25rem;
+  font-family: var(--font-sans) !important;
+  margin: 0;
+  color: #fff;
+}
+
+.batch-subtitle {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0.25rem 0 0 0;
+}
+
+.batch-overall-bar-wrap {
+  margin-bottom: 1.5rem;
+}
+
+.batch-overall-bar {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.batch-overall-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+  transition: width 0.4s ease;
+  box-shadow: 0 0 12px rgba(255, 94, 58, 0.5);
+}
+
+.batch-overall-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-top: 0.4rem;
+}
+
+.batch-render-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-height: 280px;
+  overflow-y: auto;
+  margin-bottom: 1.5rem;
+}
+
+.batch-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+}
+
+.batch-item-col-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 65%;
+}
+
+.batch-item-num {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.batch-item-text {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.status-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+}
+
+.status-badge.pending {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+}
+
+.status-badge.active {
+  background: rgba(255, 94, 58, 0.15);
+  color: var(--secondary);
+  border: 1px solid rgba(255, 94, 58, 0.3);
+  animation: pulse 1.5s infinite;
+}
+
+.status-badge.success {
+  background: rgba(255, 77, 26, 0.15);
+  color: #ff4d1a;
+  border: 1px solid rgba(255, 77, 26, 0.28);
+}
+
+.status-badge.error {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+}
+
+.completed-action-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-download-clip {
+  background: linear-gradient(135deg, #ff4d1a 0%, #e03e10 100%);
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 10px;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(255, 77, 26, 0.28);
+}
+
+.btn-download-clip:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 77, 26, 0.28);
+}
+
+.batch-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.85rem;
+}
+
+.batch-zip-download-btn {
+  padding: 0.65rem 1.25rem;
+  font-size: 0.85rem;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.rendering-in-progress-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.batch-item-error-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.batch-retry-single-btn {
+  background: var(--status-warning-bg);
+  border: 1px solid var(--status-warning);
+  color: var(--status-warning);
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.batch-retry-single-btn:hover {
+  background: rgba(245, 158, 11, 0.25);
+  box-shadow: 0 0 8px var(--status-warning-glow);
+}
+
+.batch-error-msg-box {
+  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  color: var(--status-error);
+  max-width: 320px;
+  line-height: 1.3;
+  text-align: right;
+  word-break: break-word;
+  background: var(--status-error-bg);
+  padding: 3px 8px;
+  border: 1px solid var(--status-error);
+  cursor: pointer;
+}
+
+.batch-retry-all-btn {
+  background: var(--status-warning);
+  border: 1px solid var(--status-warning);
+  color: #000;
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 0.45rem 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 0 12px var(--status-warning-glow);
+  transition: var(--transition-fast);
+}
+
+.batch-retry-all-btn:hover {
+  filter: brightness(1.15);
+}
+
+
